@@ -268,4 +268,20 @@ World Health Organization. (2025). *Suicide* [Fact sheet].
 World Health Organization, War Trauma Foundation, & World Vision International. (2011). *Psychological first aid: Guide for field workers*. WHO.
 
 Zakhour, M., et al. (2021). Suicidal ideation among Lebanese adults: Scale validation and correlates. *BMC Psychiatry, 21*, 100.
+
+## Evidence cited in the learning boxes
+
+de Jong, K., Conijn, J. M., Gallagher, R. A. V., Reshetnikova, A. S., Heij, M., & Lutz, M. C. (2021). Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. *Clinical Psychology Review, 85*, 102002. https://doi.org/10.1016/j.cpr.2021.102002
+
+Dieterich, M., Irving, C. B., Bergman, H., Khokhar, M. A., Park, B., & Marshall, M. (2017). Intensive case management for severe mental illness. *Cochrane Database of Systematic Reviews*, (1), CD007906. https://doi.org/10.1002/14651858.CD007906.pub3
+
+Elshamy, F., Hamadeh, A., Billings, J., & Alyafei, A. (2023). Mental illness and help-seeking behaviours among Middle Eastern cultures: A systematic review and meta-synthesis of qualitative data. *PLoS ONE, 18*(10), e0293525. https://doi.org/10.1371/journal.pone.0293525
+
+Galatzer-Levy, I. R., Huang, S. H., & Bonanno, G. A. (2018). Trajectories of resilience and dysfunction following potential trauma: A review and statistical evaluation. *Clinical Psychology Review, 63*, 41–55. https://doi.org/10.1016/j.cpr.2018.05.008
+
+Hayes, J. A., Gelso, C. J., Goldberg, S., & Kivlighan, D. M. (2018). Countertransference management and effective psychotherapy: Meta-analytic findings. *Psychotherapy, 55*(4), 496–507. https://doi.org/10.1037/pst0000189
+
+Rose, S., Bisson, J., Churchill, R., & Wessely, S. (2002). Psychological debriefing for preventing post traumatic stress disorder (PTSD). *Cochrane Database of Systematic Reviews*, (2), CD000560. https://doi.org/10.1002/14651858.CD000560
+
+Simon, G. E., Rutter, C. M., Peterson, D., Oliver, M., Whiteside, U., Operskalski, B., & Ludman, E. J. (2013). Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death? *Psychiatric Services, 64*(12), 1195–1202. https://doi.org/10.1176/appi.ps.201200587
 :::

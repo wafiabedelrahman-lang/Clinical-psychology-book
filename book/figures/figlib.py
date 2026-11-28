@@ -90,3 +90,27 @@ class Fig:
         )
         with open(path, "w", encoding="utf-8") as f:
             f.write(svg)
+
+
+def concept_map(path, title, subtitle, right, left, footer="بين القوسين: المحاضرة التي يُدرس فيها الموضوع"):
+    """Chapter concept map: a central ellipse with cards on both sides joined by curves."""
+    W, H, STEP = 240, 100, 125
+    n = max(len(right), len(left))
+    span = (n - 1) * STEP + H
+    cy0 = 25 + span / 2
+    f = Fig(860, 25 + span + 45)
+    f.add(f'<ellipse cx="430" cy="{cy0}" rx="140" ry="48" fill="{C["blue"][0]}"/>')
+    f.text(430, cy0 - 10, title, size=17, weight=700, color="#fff")
+    f.text(430, cy0 + 16, subtitle, size=11.5, color="#fff")
+    for col, items in ((850 - W, right), (10, left)):
+        off = (n - len(items)) * STEP / 2
+        for k, (t, b, c) in enumerate(items):
+            y = 25 + off + k * STEP
+            cy = y + H / 2
+            if col > 430:
+                f.path(f"M{col},{cy} C{col - 50},{cy} 600,{cy0} 568,{cy0}", color=C[c][0], sw=1.8)
+            else:
+                f.path(f"M{col + W},{cy} C{col + W + 50},{cy} 260,{cy0} 292,{cy0}", color=C[c][0], sw=1.8)
+            f.card(col, y, W, H, t, b, color=c, tsize=13.5, bsize=12)
+    f.text(430, 25 + span + 25, footer, size=11.5, color=MUTED)
+    f.save(path)
