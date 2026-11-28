@@ -17,7 +17,7 @@ OUT_PDF = ROOT / "كتاب_علم_النفس_الإكلينيكي_د_عبد_ال
 AUTHOR = "د. عبد الرحمن جمعة وافي"
 ROLE = ["محاضر متعاون بقسم علم النفس – جامعة الأقصى", "دكتوراه علم النفس الإكلينيكي"]
 TITLE = "علم النفس الإكلينيكي"
-SUBTITLE = "المقابلة والتقييم والتشخيص وإدارة الحالة والإشراف في الممارسة الميدانية"
+SUBTITLE = "مهارات الممارسة الميدانية في سياقات الأزمات والطوارئ"
 YEAR = "2026"
 
 FRONT = ["00-preface.md", "00b-colors.md"]
@@ -197,7 +197,7 @@ def cover_html():
     role = "<br>".join(ROLE)
     return f"""
 <section class="cover"><div class="band"></div><div class="inner">
-  <div class="kicker">مقرر مساق علم النفس الإكلينيكي — برنامج بكالوريوس علم النفس والإرشاد النفسي</div>
+  <div class="kicker">مدخل جامعي لطلبة علم النفس والإرشاد النفسي</div>
   <h1 class="title">{TITLE}</h1>
   <div class="subtitle">{SUBTITLE}</div>
   <div class="rule"></div>
@@ -210,7 +210,7 @@ def cover_html():
   <div class="sub">{SUBTITLE}</div>
   <div class="by">تأليف<br>{AUTHOR}</div>
   <div class="role">{"<br>".join(ROLE)}</div>
-  <div class="meta">كتاب المساق: يجمع محاضرات المساق الأربع عشرة في سبعة فصول<br>الطبعة الأولى {YEAR}</div>
+  <div class="meta">يضم أربع عشرة محاضرة في سبعة فصول: المقابلة، والتقييم والتشخيص، وإدارة الحالة، وتقييم خطر الانتحار، والإشراف<br>الطبعة الأولى {YEAR}</div>
 </section>
 <section class="rights">
   <div class="about"><h2>عن المؤلف</h2>
