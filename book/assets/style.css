@@ -123,6 +123,18 @@ figcaption .fignum { color: var(--blue); font-weight: 700; }
 .titlepage .sub { font-family: "Noto Kufi Arabic"; color: var(--muted); font-size: 12pt; }
 .titlepage .by { margin-top: 30mm; font-family: "Noto Kufi Arabic"; font-size: 15pt; font-weight: 700; color: var(--ink); }
 .titlepage .role { font-family: "Noto Kufi Arabic"; color: var(--muted); font-size: 10.5pt; line-height: 2; }
+.rights { break-after: page; font-size: 9.5pt; line-height: 1.9; color: var(--ink); }
+.rights .about { margin-top: 6mm; }
+.rights .about p { margin: 0 0 2.5mm; text-align: justify; }
+.rights .about h2 { font-size: 13pt; color: var(--blue); border: 0; margin: 0 0 3mm; }
+.rights .legal { margin-top: 18mm; border-top: 1px solid #c9d3db; padding-top: 5mm; color: var(--muted); }
+.rights .legal p { margin: 0 0 3mm; }
+.ixm { display: inline-block; width: 0; overflow: visible; white-space: nowrap; font-size: 1px; color: transparent; }
+.subject-index { columns: 2; column-gap: 8mm; font-size: 9.5pt; line-height: 1.7; }
+.subject-index h3 { break-after: avoid; font-size: 11pt; color: var(--blue); margin: 3mm 0 1mm; border: 0; }
+.subject-index p { margin: 0 0 .6mm; break-inside: avoid; }
+.subject-index .pg { color: var(--muted); }
+.subject-index bdi { white-space: nowrap; }
 .titlepage .meta { margin-top: 40mm; font-size: 10pt; color: var(--muted); line-height: 2; }
 
 h1.fronthead { font-size: 20pt; color: var(--blue); border-bottom: 3px solid var(--blue); padding-bottom: 4mm; margin: 0 0 6mm; break-before: page; }
