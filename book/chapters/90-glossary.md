@@ -112,4 +112,19 @@
 | Safety Planning Intervention | تدخل خطة السلامة |
 | Means Safety | جعل المحيط آمنًا (تقليل الوصول إلى الوسائل) |
 | Postvention | الدعم بعد الحادثة |
+
+## الفصل الثامن: التدخل في الصدمة
+
+| المصطلح | المعنى |
+|---|---|
+| Trauma-Focused CBT (TF-CBT) | العلاج المعرفي السلوكي المركّز على الصدمة |
+| Cognitive Processing Therapy (CPT) / Cognitive Therapy (CT) / Prolonged Exposure (PE) | المعالجة المعرفية / العلاج المعرفي / التعريض المطوّل |
+| Eye Movement Desensitization and Reprocessing (EMDR) | إزالة الحساسية وإعادة المعالجة بحركات العين |
+| Narrative Exposure Therapy (NET) | العلاج بالتعريض السردي |
+| Emotional Freedom Techniques (EFT) | تقنية الحرية النفسية |
+| Subjective Units of Distress (SUDS) | وحدات الانزعاج الذاتي (التقدير من 0 إلى 10) |
+| Stabilization / Grounding | التثبيت / التأريض |
+| Complex PTSD | اضطراب ما بعد الصدمة المركّب |
+| Psychological Debriefing | التفريغ النفسي |
+| Phase-based Treatment | العلاج بالمراحل |
 :::

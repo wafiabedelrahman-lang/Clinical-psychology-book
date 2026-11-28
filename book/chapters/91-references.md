@@ -17,6 +17,8 @@
 
 وافي، عبد الرحمن جمعة. (2026). *محاضرات مساق علم النفس الإكلينيكي* [محاضرات مسجلة وأدلة مصورة]. قسم علم النفس، جامعة الأقصى.
 
+وافي، عبد الرحمن جمعة. (2010). *تقنية الحرية النفسية EFT: المستوى الأول* [شرائح تدريبية]. (شكر المؤلف د. حمود العبري وأ. عماد النهار على مادتهما العلمية).
+
 برنامج التدريب على الإشراف المهني والكوتشينغ في المهن المساعدة. (2013). *مقدمة في الإشراف المهني* (المساق الأول) [مادة تدريبية]. الأكاديمية الدولية في برلين (INA) وجامعة سيغموند فرويد الخاصة في برلين، بالتعاون مع برنامج غزة للصحة النفسية.
 
 أطباء العالم (MdM)، مصر. (2018). *دليل التدريب على الصحة النفسية* (النسخة العربية).
@@ -271,6 +273,12 @@ Zakhour, M., et al. (2021). Suicidal ideation among Lebanese adults: Scale valid
 
 ## Evidence cited in the learning boxes
 
+Boness, C. L., Pfund, R., & Tolin, D. F. (2024). Acupressure in psychotherapy as an unsinkable rubber duck: A reply to Feinstein (2023). *Journal of Psychotherapy Integration, 34*(2), 190–199. https://doi.org/10.1037/int0000315
+
+Chen, W.-T., Chao, T.-Y., Huang, W.-Z., Hsu, C.-W., Tseng, P.-T., Tzeng, N.-S., Chang, H.-A., Yeh, C.-B., Weng, J.-P., Hsieh, P.-H., & Chen, T.-Y. (2025). Effectiveness of emotional freedom techniques in alleviating symptoms associated with posttraumatic stress disorder: A systematic review and meta-analysis. *European Archives of Psychiatry and Clinical Neuroscience, 275*(7), 2027–2037. https://doi.org/10.1007/s00406-025-02000-4
+
+Church, D., Stapleton, P., Yang, A., & Gallo, F. (2018). Is tapping on acupuncture points an active ingredient in emotional freedom techniques? A systematic review and meta-analysis of comparative studies. *The Journal of Nervous and Mental Disease, 206*(10), 783–793. https://doi.org/10.1097/NMD.0000000000000878 (Corrigendum: *208*(8), 632–635. https://doi.org/10.1097/NMD.0000000000001222)
+
 de Jong, K., Conijn, J. M., Gallagher, R. A. V., Reshetnikova, A. S., Heij, M., & Lutz, M. C. (2021). Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. *Clinical Psychology Review, 85*, 102002. https://doi.org/10.1016/j.cpr.2021.102002
 
 Dieterich, M., Irving, C. B., Bergman, H., Khokhar, M. A., Park, B., & Marshall, M. (2017). Intensive case management for severe mental illness. *Cochrane Database of Systematic Reviews*, (1), CD007906. https://doi.org/10.1002/14651858.CD007906.pub3
@@ -281,7 +289,21 @@ Galatzer-Levy, I. R., Huang, S. H., & Bonanno, G. A. (2018). Trajectories of res
 
 Hayes, J. A., Gelso, C. J., Goldberg, S., & Kivlighan, D. M. (2018). Countertransference management and effective psychotherapy: Meta-analytic findings. *Psychotherapy, 55*(4), 496–507. https://doi.org/10.1037/pst0000189
 
+Lely, J. C. G., Smid, G. E., Jongedijk, R. A., Knipscheer, J. W., & Kleber, R. J. (2019). The effectiveness of narrative exposure therapy: A review, meta-analysis and meta-regression analysis. *European Journal of Psychotraumatology, 10*(1), 1550344. https://doi.org/10.1080/20008198.2018.1550344
+
+Lewis, C., Roberts, N. P., Andrew, M., Starling, E., & Bisson, J. I. (2020a). Psychological therapies for post-traumatic stress disorder in adults: Systematic review and meta-analysis. *European Journal of Psychotraumatology, 11*(1), 1729633. https://doi.org/10.1080/20008198.2020.1729633
+
+Lewis, C., Roberts, N. P., Gibson, S., & Bisson, J. I. (2020b). Dropout from psychological therapies for post-traumatic stress disorder (PTSD) in adults: Systematic review and meta-analysis. *European Journal of Psychotraumatology, 11*(1), 1709709. https://doi.org/10.1080/20008198.2019.1709709
+
+Raghuraman, S., Stuttard, N., & Hunt, N. (2021). Evaluating narrative exposure therapy for post-traumatic stress disorder and depression symptoms: A meta-analysis of the evidence base. *Clinical Psychology & Psychotherapy, 28*(1), 1–23. https://doi.org/10.1002/cpp.2486
+
 Rose, S., Bisson, J., Churchill, R., & Wessely, S. (2002). Psychological debriefing for preventing post traumatic stress disorder (PTSD). *Cochrane Database of Systematic Reviews*, (2), CD000560. https://doi.org/10.1002/14651858.CD000560
 
+Sebastian, B., & Nelms, J. (2017). The effectiveness of emotional freedom techniques in the treatment of posttraumatic stress disorder: A meta-analysis. *Explore, 13*(1), 16–25. https://doi.org/10.1016/j.explore.2016.10.001
+
 Simon, G. E., Rutter, C. M., Peterson, D., Oliver, M., Whiteside, U., Operskalski, B., & Ludman, E. J. (2013). Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death? *Psychiatric Services, 64*(12), 1195–1202. https://doi.org/10.1176/appi.ps.201200587
+
+Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., & O'Keefe, T. (2023). Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 14*, 1195286. https://doi.org/10.3389/fpsyg.2023.1195286
+
+van Vliet, N. I., Stant, A. D., Huntjens, R., van Dijk, M. K., & de Jongh, A. (2024). Cost-effectiveness analysis of the treatment of posttraumatic stress disorder related to childhood abuse: Comparison of phase-based treatment and direct trauma-focused treatment. *Frontiers in Psychology, 15*, 1310372. https://doi.org/10.3389/fpsyg.2024.1310372
 :::

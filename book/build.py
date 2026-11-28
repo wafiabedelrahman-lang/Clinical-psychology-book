@@ -29,6 +29,7 @@ CHAPTERS = [
     "05-diagnosis-assessment.md",
     "06-suicide-risk.md",
     "07-supervision.md",
+    "08-trauma-techniques.md",
 ]
 BACK = ["89-appendix.md", "90-glossary.md", "91-references.md"]
 
@@ -48,6 +49,7 @@ LECTURES = [
     (12, "الاختبارات والمقاييس النفسية", 5, ""),
     (13, "تقييم خطر الانتحار", 6, ""),
     (14, "الإشراف الإكلينيكي ورعاية الأخصائي", 7, ""),
+    (15, "التدخل في الصدمة والضغوط: التقنيات الحديثة وحدودها", 8, ""),
 ]
 CH_NAMES = {}
 
@@ -210,7 +212,7 @@ def cover_html():
   <div class="sub">{SUBTITLE}</div>
   <div class="by">تأليف<br>{AUTHOR}</div>
   <div class="role">{"<br>".join(ROLE)}</div>
-  <div class="meta">يضم أربع عشرة محاضرة في سبعة فصول: المقابلة، والتقييم والتشخيص، وإدارة الحالة، وتقييم خطر الانتحار، والإشراف<br>الطبعة الأولى {YEAR}</div>
+  <div class="meta">يضم خمس عشرة محاضرة في ثمانية فصول: المقابلة، والتقييم والتشخيص، وإدارة الحالة، وتقييم خطر الانتحار، والإشراف، والتدخل في الصدمة<br>الطبعة الأولى {YEAR}</div>
 </section>
 <section class="rights">
   <div class="about"><h2>عن المؤلف</h2>
