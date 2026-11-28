@@ -279,6 +279,8 @@ Chen, W.-T., Chao, T.-Y., Huang, W.-Z., Hsu, C.-W., Tseng, P.-T., Tzeng, N.-S., 
 
 Church, D., Stapleton, P., Yang, A., & Gallo, F. (2018). Is tapping on acupuncture points an active ingredient in emotional freedom techniques? A systematic review and meta-analysis of comparative studies. *The Journal of Nervous and Mental Disease, 206*(10), 783–793. https://doi.org/10.1097/NMD.0000000000000878 (Corrigendum: *208*(8), 632–635. https://doi.org/10.1097/NMD.0000000000001222)
 
+de Jongh, A., de Roos, C., & El-Leithy, S. (2024). State of the science: Eye movement desensitization and reprocessing (EMDR) therapy. *Journal of Traumatic Stress, 37*(2), 205–216. https://doi.org/10.1002/jts.23012
+
 de Jong, K., Conijn, J. M., Gallagher, R. A. V., Reshetnikova, A. S., Heij, M., & Lutz, M. C. (2021). Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. *Clinical Psychology Review, 85*, 102002. https://doi.org/10.1016/j.cpr.2021.102002
 
 Dieterich, M., Irving, C. B., Bergman, H., Khokhar, M. A., Park, B., & Marshall, M. (2017). Intensive case management for severe mental illness. *Cochrane Database of Systematic Reviews*, (1), CD007906. https://doi.org/10.1002/14651858.CD007906.pub3
@@ -304,6 +306,8 @@ Sebastian, B., & Nelms, J. (2017). The effectiveness of emotional freedom techni
 Simon, G. E., Rutter, C. M., Peterson, D., Oliver, M., Whiteside, U., Operskalski, B., & Ludman, E. J. (2013). Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death? *Psychiatric Services, 64*(12), 1195–1202. https://doi.org/10.1176/appi.ps.201200587
 
 Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., & O'Keefe, T. (2023). Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 14*, 1195286. https://doi.org/10.3389/fpsyg.2023.1195286
+
+Sturt, J., Ali, S., Robertson, W., Metcalfe, D., Grove, A., Bourne, C., & Bridle, C. (2012). Neurolinguistic programming: A systematic review of the effects on health outcomes. *British Journal of General Practice, 62*(604), e757–e764. https://doi.org/10.3399/bjgp12X658287
 
 van Vliet, N. I., Stant, A. D., Huntjens, R., van Dijk, M. K., & de Jongh, A. (2024). Cost-effectiveness analysis of the treatment of posttraumatic stress disorder related to childhood abuse: Comparison of phase-based treatment and direct trauma-focused treatment. *Frontiers in Psychology, 15*, 1310372. https://doi.org/10.3389/fpsyg.2024.1310372
 :::
