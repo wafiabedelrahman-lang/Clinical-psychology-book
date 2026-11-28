@@ -12,7 +12,7 @@ from pathlib import Path
 BOOK = Path(__file__).resolve().parent
 ROOT = BOOK.parent
 BUILD = BOOK / "build"
-OUT_PDF = ROOT / "كتاب_علم_النفس_الإكلينيكي_د_عبد_الرحمن_وافي.pdf"
+OUT_PDF = ROOT / "علم_النفس_الإكلينيكي_مهارات_الممارسة_الميدانية_د_عبد_الرحمن_وافي.pdf"
 
 AUTHOR = "د. عبد الرحمن جمعة وافي"
 ROLE = ["محاضر متعاون بقسم علم النفس – جامعة الأقصى", "دكتوراه علم النفس الإكلينيكي"]
