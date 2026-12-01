@@ -122,6 +122,7 @@
 | Eye Movement Desensitization and Reprocessing (EMDR) | إزالة الحساسية وإعادة المعالجة بحركات العين |
 | Narrative Exposure Therapy (NET) | العلاج بالتعريض السردي |
 | Integral Eye Movement Therapy (IEMT) | العلاج التكاملي بحركة العين |
+| Havening Techniques | تقنية الهيفنينج (اللمس الذاتي) |
 | Neurolinguistic Programming (NLP) | البرمجة اللغوية العصبية |
 | Emotional Freedom Techniques (EFT) | تقنية الحرية النفسية |
 | Subjective Units of Distress (SUDS) | وحدات الانزعاج الذاتي (التقدير من 0 إلى 10) |

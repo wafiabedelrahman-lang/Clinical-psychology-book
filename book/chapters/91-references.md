@@ -279,6 +279,8 @@ Chen, W.-T., Chao, T.-Y., Huang, W.-Z., Hsu, C.-W., Tseng, P.-T., Tzeng, N.-S., 
 
 Church, D., Stapleton, P., Yang, A., & Gallo, F. (2018). Is tapping on acupuncture points an active ingredient in emotional freedom techniques? A systematic review and meta-analysis of comparative studies. *The Journal of Nervous and Mental Disease, 206*(10), 783–793. https://doi.org/10.1097/NMD.0000000000000878 (Corrigendum: *208*(8), 632–635. https://doi.org/10.1097/NMD.0000000000001222)
 
+Cizmic, Z., Edusei, E., Anoushiravani, A. A., Zuckerman, J., Ruden, R., & Schwarzkopf, R. (2018). The effect of psychosensory therapy on short-term outcomes of total joint arthroplasty: A randomized controlled trial. *Orthopedics, 41*(6), e848–e853. https://doi.org/10.3928/01477447-20181010-04
+
 de Jongh, A., de Roos, C., & El-Leithy, S. (2024). State of the science: Eye movement desensitization and reprocessing (EMDR) therapy. *Journal of Traumatic Stress, 37*(2), 205–216. https://doi.org/10.1002/jts.23012
 
 de Jong, K., Conijn, J. M., Gallagher, R. A. V., Reshetnikova, A. S., Heij, M., & Lutz, M. C. (2021). Using progress feedback to improve outcomes and reduce drop-out, treatment duration, and deterioration: A multilevel meta-analysis. *Clinical Psychology Review, 85*, 102002. https://doi.org/10.1016/j.cpr.2021.102002
@@ -301,6 +303,8 @@ Raghuraman, S., Stuttard, N., & Hunt, N. (2021). Evaluating narrative exposure t
 
 Rose, S., Bisson, J., Churchill, R., & Wessely, S. (2002). Psychological debriefing for preventing post traumatic stress disorder (PTSD). *Cochrane Database of Systematic Reviews*, (2), CD000560. https://doi.org/10.1002/14651858.CD000560
 
+Ruden, R. A. (2019). Harnessing electroceuticals to treat disorders arising from traumatic stress: Theoretical considerations using a psychosensory model. *Explore, 15*(3), 222–229. https://doi.org/10.1016/j.explore.2018.05.005
+
 Sebastian, B., & Nelms, J. (2017). The effectiveness of emotional freedom techniques in the treatment of posttraumatic stress disorder: A meta-analysis. *Explore, 13*(1), 16–25. https://doi.org/10.1016/j.explore.2016.10.001
 
 Simon, G. E., Rutter, C. M., Peterson, D., Oliver, M., Whiteside, U., Operskalski, B., & Ludman, E. J. (2013). Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death? *Psychiatric Services, 64*(12), 1195–1202. https://doi.org/10.1176/appi.ps.201200587
@@ -309,5 +313,11 @@ Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., 
 
 Sturt, J., Ali, S., Robertson, W., Metcalfe, D., Grove, A., Bourne, C., & Bridle, C. (2012). Neurolinguistic programming: A systematic review of the effects on health outcomes. *British Journal of General Practice, 62*(604), e757–e764. https://doi.org/10.3399/bjgp12X658287
 
+Sumich, A., Heym, N., Sarkar, M., Burgess, T., French, J., Hatch, L., & Hunter, K. (2022). The power of touch: The effects of havening touch on subjective distress, mood, brain function, and psychological health. *Psychology & Neuroscience*. https://doi.org/10.1037/pne0000288
+
+Thandi, G., Tom, D., Gould, M., McKenna, P., & Greenberg, N. (2015). Impact of a single-session of havening. *Health Science Journal, 9*(5).
+
 van Vliet, N. I., Stant, A. D., Huntjens, R., van Dijk, M. K., & de Jongh, A. (2024). Cost-effectiveness analysis of the treatment of posttraumatic stress disorder related to childhood abuse: Comparison of phase-based treatment and direct trauma-focused treatment. *Frontiers in Psychology, 15*, 1310372. https://doi.org/10.3389/fpsyg.2024.1310372
+
+Youngson, R. (2025). A novel theory of trauma offers new treatment possibilities. *New Zealand Medical Journal, 138*(1623), 95–104. https://doi.org/10.26635/6965.6955
 :::
