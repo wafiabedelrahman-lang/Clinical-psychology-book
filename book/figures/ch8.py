@@ -98,11 +98,11 @@ for i, (t, b, c) in enumerate(steps):
         f.line(x - 2, 93, x - gap + 3, 93, color=MUTED, sw=1.5, arrow=True)
     x -= w + gap
 f.text(430, 196, "نقاط النقر الشائعة بالترتيب", size=14.5, weight=700, color=C["blue"][0])
-pts = ["قمة الرأس", "الحاجب", "جانب العين", "تحت العين", "تحت الأنف", "الذقن", "عظمة الترقوة", "حافة الكف"]
-pw, pg = 94, 10
+pts = ["قمة الرأس", "الحاجب", "جانب العين", "تحت العين", "تحت الأنف", "الذقن", "عظمة الترقوة", "تحت الذراع", "حافة الكف"]
+pw, pg = 84, 8
 x = 860 - 18 - pw
 for p in pts:
-    f.pill(x, 212, pw, 34, p, color="blue", size=12, solid=False)
+    f.pill(x, 212, pw, 34, p, color="blue", size=11.5, solid=False)
     x -= pw + pg
 f.rect(18, 268, 824, 90, "rose")
 f.text(430, 288, "ضوابط الأمان", size=14, weight=700, color=C["rose"][0])
@@ -131,12 +131,18 @@ f.text(100, 142, "عظمة\nالترقوة", size=12.5, color=R)
 f.text(336, 142, "عظمة\nالترقوة", size=12.5, color=R)
 # hand side (karate chop)
 f.add(f'<circle cx="95" cy="386" r="9" fill="{R}"/>')
-f.line(95, 386, 70, 440, color=R, sw=1.2)
-f.text(70, 456, "حافة الكف", size=12.5, color=R)
+f.line(95, 386, 70, 408, color=R, sw=1.2)
+f.text(70, 424, "حافة الكف", size=12.5, color=R)
 f.add(f'<circle cx="341" cy="386" r="9" fill="{R}"/>')
-f.line(341, 386, 366, 440, color=R, sw=1.2)
-f.text(366, 456, "حافة الكف", size=12.5, color=R)
-f.text(218, 470, "نتجنب الصدر والثدي والبطن", size=12, color=MUTED)
+f.line(341, 386, 366, 408, color=R, sw=1.2)
+f.text(366, 424, "حافة الكف", size=12.5, color=R)
+# under-arm points (side of the ribcage)
+for px, lx, anc in ((115, 50, 0), (321, 386, 0)):
+    f.add(f'<circle cx="{px}" cy="298" r="7" fill="{R}"/>')
+    f.line(px, 298, lx, 298, color=R, sw=1.2)
+f.text(48, 316, "تحت\nالذراع", size=12.5, color=R)
+f.text(388, 316, "تحت\nالذراع", size=12.5, color=R)
+f.text(218, 458, "نتجنب الصدر والثدي والبطن. وتحت الذراع على جانب الأضلاع:\nيجوز وضع اليد عليه أو تخطّيه إن لم يرتح العميل", size=12, color=MUTED)
 # face (right panel)
 f.rect(442, 50, 400, 440, "blue")
 f.text(642, 74, "الوجه", size=14, weight=700, color=C["blue"][0])
