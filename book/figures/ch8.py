@@ -1,4 +1,4 @@
-from figlib import Fig, C, MUTED, concept_map
+from figlib import Fig, C, MUTED, concept_map, FONT
 
 # 8-1 evidence ladder ---------------------------------------------------------------------------
 f = Fig(860, 420)
@@ -167,6 +167,13 @@ for i, (px, py, lab, side, lx) in enumerate(pts):
 f.text(642, 472, "النقر بأطراف الأصابع نقرًا خفيفًا، والعميل ينقر بنفسه", size=12, color=MUTED)
 f.rect(18, 504, 824, 46, "amber")
 f.text(430, 527, "هذه النقاط من تقليد التقنية، وهي مأخوذة من نقاط الوخز الصيني، ولا يثبت دليل وجود «مراكز طاقة» تحتها. لذلك نقدّمها طريقةً للتركيز لا حقيقة تشريحية.", size=12, color=C["amber"][0])
+# numbered badges and standard abbreviations (order = Fig 8-4 order) -------------------------------
+def badge(x, y, n):
+    f.add(f'<circle cx="{x}" cy="{y}" r="10.5" fill="{R}"/>')
+    f.add(f'<text x="{x}" y="{y + 4.5}" font-family="{FONT}" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">{n}</text>')
+for x, y, n in ((642, 134, 1), (580, 232, 2), (570, 262, 3), (600, 288, 4), (642, 332, 5), (642, 388, 6),
+                (190, 214, 7), (246, 214, 7), (115, 298, 8), (321, 298, 8), (95, 386, 9), (341, 386, 9)):
+    badge(x, y, n)
 f.save("fig-8-5-eft-points.svg")
 
 # 8-3 readiness questions ----------------------------------------------------------------------------
