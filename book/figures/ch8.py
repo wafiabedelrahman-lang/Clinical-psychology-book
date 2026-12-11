@@ -109,6 +109,60 @@ f.text(430, 288, "ضوابط الأمان", size=14, weight=700, color=C["rose"]
 f.text(430, 322, "العميل ينقر بنفسه ولا يلمسه المعالج  ·  نستأذن قبل كل خطوة\nنتجنب الصدر والثدي  ·  إن زاد الانزعاج أو غاب عن الواقع نتوقف ونرجع للتثبيت", size=12.5)
 f.save("fig-8-4-eft-steps.svg")
 
+
+# 8-5 EFT tapping points on face and body --------------------------------------------------------
+f = Fig(860, 560)
+S, SF = C["slate"][0], C["slate"][1]
+R, RF = C["rose"][0], C["rose"][1]
+f.text(430, 28, "أين ننقر؟ نقاط النقر في EFT على الوجه والجسد", size=17, weight=700, color=C["blue"][0])
+# body (left panel)
+f.rect(18, 50, 400, 440, "slate")
+f.text(218, 74, "الجسد", size=14, weight=700, color=S)
+f.add(f'<circle cx="218" cy="140" r="42" fill="{SF}" stroke="{S}" stroke-width="2"/>')
+f.add(f'<rect x="203" y="178" width="30" height="26" fill="{SF}" stroke="{S}" stroke-width="2"/>')
+f.add(f'<path d="M120 232 Q140 204 203 204 L233 204 Q296 204 316 232 L330 420 L106 420 Z" fill="{SF}" stroke="{S}" stroke-width="2"/>')
+f.add(f'<path d="M120 232 L84 380 L106 388 L140 270 M316 232 L352 380 L330 388 L296 270" fill="none" stroke="{S}" stroke-width="2"/>')
+# collarbone points
+for px in (190, 246):
+    f.add(f'<circle cx="{px}" cy="214" r="7" fill="{R}"/>')
+f.line(190, 214, 120, 150, color=R, sw=1.2)
+f.line(246, 214, 316, 150, color=R, sw=1.2)
+f.text(100, 142, "عظمة\nالترقوة", size=12.5, color=R)
+f.text(336, 142, "عظمة\nالترقوة", size=12.5, color=R)
+# hand side (karate chop)
+f.add(f'<circle cx="95" cy="386" r="9" fill="{R}"/>')
+f.line(95, 386, 70, 440, color=R, sw=1.2)
+f.text(70, 456, "حافة الكف", size=12.5, color=R)
+f.add(f'<circle cx="341" cy="386" r="9" fill="{R}"/>')
+f.line(341, 386, 366, 440, color=R, sw=1.2)
+f.text(366, 456, "حافة الكف", size=12.5, color=R)
+f.text(218, 470, "نتجنب الصدر والثدي والبطن", size=12, color=MUTED)
+# face (right panel)
+f.rect(442, 50, 400, 440, "blue")
+f.text(642, 74, "الوجه", size=14, weight=700, color=C["blue"][0])
+f.add(f'<ellipse cx="642" cy="280" rx="108" ry="150" fill="{C["blue"][1]}" stroke="{C["blue"][0]}" stroke-width="2"/>')
+for ex in (600, 684):
+    f.add(f'<ellipse cx="{ex}" cy="262" rx="22" ry="10" fill="#ffffff" stroke="{S}" stroke-width="1.8"/>')
+    f.add(f'<circle cx="{ex}" cy="262" r="5" fill="{S}"/>')
+f.add(f'<path d="M642 270 L632 318 L652 318" fill="none" stroke="{S}" stroke-width="1.8"/>')
+f.add(f'<path d="M612 356 Q642 374 672 356" fill="none" stroke="{S}" stroke-width="2"/>')
+pts = [
+    (642, 134, "قمة الرأس", "L", 530),
+    (580, 232, "بداية الحاجب", "L", 530),
+    (570, 262, "جانب العين", "L", 530),
+    (600, 288, "تحت العين", "L", 530),
+    (642, 332, "تحت الأنف", "R", 760),
+    (642, 388, "الذقن", "R", 760),
+]
+for i, (px, py, lab, side, lx) in enumerate(pts):
+    f.add(f'<circle cx="{px}" cy="{py}" r="7" fill="{R}"/>')
+    f.line(px, py, lx, py, color=R, sw=1.2)
+    f.text(lx - 6 if side == "L" else lx + 6, py + 4, lab, size=12.5, color=R, anchor="start" if side == "L" else "end")
+f.text(642, 472, "النقر بأطراف الأصابع نقرًا خفيفًا، والعميل ينقر بنفسه", size=12, color=MUTED)
+f.rect(18, 504, 824, 46, "amber")
+f.text(430, 527, "هذه النقاط من تقليد التقنية، وهي مأخوذة من نقاط الوخز الصيني، ولا يثبت دليل وجود «مراكز طاقة» تحتها. لذلك نقدّمها طريقةً للتركيز لا حقيقة تشريحية.", size=12, color=C["amber"][0])
+f.save("fig-8-5-eft-points.svg")
+
 # 8-3 readiness questions ----------------------------------------------------------------------------
 f = Fig(860, 440)
 qs = [
@@ -128,10 +182,10 @@ for i, (q, a, c) in enumerate(qs):
     y += 94
 f.rect(430, y, 420, 40, "green", solid=True, r=10)
 f.text(640, y + 20, "إن انتفت الموانع كلها: نبدأ بما يناسب كفاءتنا", size=13.5, weight=700, color="#fff")
-f.save("fig-8-5-readiness.svg")
+f.save("fig-8-6-readiness.svg")
 
 # 8-4 chapter concept map ----------------------------------------------------------------------------
-concept_map("fig-8-6-map.svg", "التدخل في الصدمة", "نختار بالدليل ونعمل بحدود الكفاءة",
+concept_map("fig-8-7-map.svg", "التدخل في الصدمة", "نختار بالدليل ونعمل بحدود الكفاءة",
     [("أساسيات الصدمة", "إعادة معايشة · تجنب · استثارة\nأغلب الناس يتحسنون بالدعم", "slate"),
      ("سلّم الأدلة", "الخط الأول · واعد · ناشئ\nداعم · لا يُوصى به", "green"),
      ("مهارات التثبيت", "تأريض · تنفس · مكان آمن\nنبدأ بها وننهي بها", "teal")],
