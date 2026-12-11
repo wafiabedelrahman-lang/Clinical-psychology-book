@@ -66,6 +66,12 @@ def md_to_html(path: Path) -> str:
                "-t", "html5", "--wrap=none"])
 
 
+def data_uri(path: Path) -> str:
+    import base64
+    mime = "image/png" if path.suffix == ".png" else "image/jpeg"
+    return f"data:{mime};base64," + base64.b64encode(path.read_bytes()).decode()
+
+
 def inline_figures(html: str) -> str:
     """Replace <img src="figures/x.svg"> by the SVG itself (web fonts do not reach <img> SVGs)
     and prefix captions with the figure number taken from the id (fig:1-2 -> الشكل 1-2)."""
@@ -77,12 +83,16 @@ def inline_figures(html: str) -> str:
     def fig(m):
         block = m.group(0)
         fid = re.search(r'id="fig:([\d-]+)"', block)
-        src = re.search(r'src="([^"]+\.svg)"', block)
+        src = re.search(r'src="([^"]+\.(?:svg|jpg|png))"', block)
         cap = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", block, re.S)
         num = fid.group(1) if fid else ""
         caption = cap.group(1) if cap else ""
         label = f'<span class="fignum">الشكل {num}:</span> ' if num else ""
-        return f'<figure id="fig-{num}">{svg_for(src.group(1))}<figcaption>{label}{caption}</figcaption></figure>'
+        if not src.group(1).endswith(".svg"):
+            body = f'<img src="{data_uri(BOOK / src.group(1))}" style="display:block;margin:0 auto;max-width:100%;max-height:17.5cm">'
+        else:
+            body = svg_for(src.group(1))
+        return f'<figure id="fig-{num}">{body}<figcaption>{label}{caption}</figcaption></figure>'
 
     html = re.sub(r"<figure[^>]*>.*?</figure>", fig, html, flags=re.S)
     return html
