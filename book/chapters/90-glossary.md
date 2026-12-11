@@ -123,6 +123,10 @@
 | Narrative Exposure Therapy (NET) | العلاج بالتعريض السردي |
 | Integral Eye Movement Therapy (IEMT) | العلاج التكاملي بحركة العين |
 | Havening Techniques | تقنية الهيفنينج (اللمس الذاتي) |
+| Imagery Rescripting | إعادة كتابة الصورة الذهنية |
+| Rewind Technique | تقنية الإعادة العكسية |
+| Memory Reconsolidation | إعادة توطيد الذاكرة |
+| Working Memory Taxation | استنزاف الذاكرة العاملة |
 | Neurolinguistic Programming (NLP) | البرمجة اللغوية العصبية |
 | Emotional Freedom Techniques (EFT) | تقنية الحرية النفسية |
 | Subjective Units of Distress (SUDS) | وحدات الانزعاج الذاتي (التقدير من 0 إلى 10) |

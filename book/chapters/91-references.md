@@ -15,6 +15,14 @@
 
 سرحان، وليد. (2026). *الانتحار: التقييم وإدارة الحالة والمتابعة الأسرية* [محاضرة مرئية]. منصة جودة الحياة.
 
+العطاس، هاشم. (2026، 31 أغسطس). *العلاج النفسي التكاملي للصدمات النفسية* (المحاضرة الثامنة، الدورة السابعة «مداخل متعددة لفهم وعلاج PTSD») [محاضرة مرئية]. https://www.youtube.com/watch?v=VzKezYa72AA
+
+العطاس، هاشم. (2026، 21 نوفمبر). *الأساس النظري وعلم الأعصاب وتقنية العمليات الحسابية* (المحاضرة الأولى، الدورة التاسعة «تقنيات حديثة لمعالجة الصدمات النفسية») [محاضرة مرئية]. https://www.youtube.com/watch?v=5BbvhrrdPWw
+
+العطاس، هاشم. (2026، 28 نوفمبر). *تقنيات باستخدام التخيل لمعالجة الصدمات النفسية* (المحاضرة الثانية، الدورة التاسعة) [محاضرة مرئية]. https://www.youtube.com/watch?v=d2scEK0YxI0
+
+العطاس، هاشم. (2026، 5 ديسمبر). *تقنيات باستخدام الذكريات لمعالجة الصدمات النفسية* (المحاضرة الثالثة، الدورة التاسعة) [محاضرة مرئية]. https://www.youtube.com/watch?v=M9PFNNjx9bA
+
 وافي، عبد الرحمن جمعة. (2026). *محاضرات مساق علم النفس الإكلينيكي* [محاضرات مسجلة وأدلة مصورة]. قسم علم النفس، جامعة الأقصى.
 
 وافي، عبد الرحمن جمعة. (2010). *تقنية الحرية النفسية EFT: المستوى الأول* [شرائح تدريبية]. (شكر المؤلف د. حمود العبري وأ. عماد النهار على مادتهما العلمية).
@@ -273,9 +281,13 @@ Zakhour, M., et al. (2021). Suicidal ideation among Lebanese adults: Scale valid
 
 ## Evidence cited in the learning boxes
 
+Astill Wright, L., Barawi, K., Kitchiner, N., Kitney, D., Lewis, C., Roberts, A., Roberts, N. P., Simon, N., Ariti, C., Nussey, I., Muss, D., & Bisson, J. I. (2023). Rewind for posttraumatic stress disorder: A randomised controlled trial. *Depression and Anxiety, 2023*, 6279649. https://doi.org/10.1155/2023/6279649
+
 Boness, C. L., Pfund, R., & Tolin, D. F. (2024). Acupressure in psychotherapy as an unsinkable rubber duck: A reply to Feinstein (2023). *Journal of Psychotherapy Integration, 34*(2), 190–199. https://doi.org/10.1037/int0000315
 
 Chen, W.-T., Chao, T.-Y., Huang, W.-Z., Hsu, C.-W., Tseng, P.-T., Tzeng, N.-S., Chang, H.-A., Yeh, C.-B., Weng, J.-P., Hsieh, P.-H., & Chen, T.-Y. (2025). Effectiveness of emotional freedom techniques in alleviating symptoms associated with posttraumatic stress disorder: A systematic review and meta-analysis. *European Archives of Psychiatry and Clinical Neuroscience, 275*(7), 2027–2037. https://doi.org/10.1007/s00406-025-02000-4
+
+Church, D., Stapleton, P., Vasudevan, A., & O'Keefe, T. (2022). Clinical EFT as an evidence-based practice for the treatment of psychological and physiological conditions: A systematic review. *Frontiers in Psychology, 13*, 951451. https://doi.org/10.3389/fpsyg.2022.951451
 
 Church, D., Stapleton, P., Yang, A., & Gallo, F. (2018). Is tapping on acupuncture points an active ingredient in emotional freedom techniques? A systematic review and meta-analysis of comparative studies. *The Journal of Nervous and Mental Disease, 206*(10), 783–793. https://doi.org/10.1097/NMD.0000000000000878 (Corrigendum: *208*(8), 632–635. https://doi.org/10.1097/NMD.0000000000001222)
 
@@ -293,11 +305,21 @@ Galatzer-Levy, I. R., Huang, S. H., & Bonanno, G. A. (2018). Trajectories of res
 
 Hayes, J. A., Gelso, C. J., Goldberg, S., & Kivlighan, D. M. (2018). Countertransference management and effective psychotherapy: Meta-analytic findings. *Psychotherapy, 55*(4), 496–507. https://doi.org/10.1037/pst0000189
 
+Iyadurai, L., Blackwell, S. E., Meiser-Stedman, R., Watson, P. C., Bonsall, M. B., Geddes, J. R., Nobre, A. C., & Holmes, E. A. (2018). Preventing intrusive memories after trauma via a brief intervention involving Tetris computer game play in the emergency department: A proof-of-concept randomized controlled trial. *Molecular Psychiatry, 23*(3), 674–682. https://doi.org/10.1038/mp.2017.23
+
+Kip, A., Schoppe, L., Arntz, A., & Morina, N. (2023). Efficacy of imagery rescripting in treating mental disorders associated with aversive memories: An updated meta-analysis. *Journal of Anxiety Disorders, 99*, 102772. https://doi.org/10.1016/j.janxdis.2023.102772
+
+Kroener, J., Hack, L., Mayer, B., & Sosic-Vasic, Z. (2023). Imagery rescripting as a short intervention for symptoms associated with mental images in clinical disorders: A systematic review and meta-analysis. *Journal of Psychiatric Research, 166*, 49–60. https://doi.org/10.1016/j.jpsychires.2023.09.010
+
 Lely, J. C. G., Smid, G. E., Jongedijk, R. A., Knipscheer, J. W., & Kleber, R. J. (2019). The effectiveness of narrative exposure therapy: A review, meta-analysis and meta-regression analysis. *European Journal of Psychotraumatology, 10*(1), 1550344. https://doi.org/10.1080/20008198.2018.1550344
 
 Lewis, C., Roberts, N. P., Andrew, M., Starling, E., & Bisson, J. I. (2020a). Psychological therapies for post-traumatic stress disorder in adults: Systematic review and meta-analysis. *European Journal of Psychotraumatology, 11*(1), 1729633. https://doi.org/10.1080/20008198.2020.1729633
 
 Lewis, C., Roberts, N. P., Gibson, S., & Bisson, J. I. (2020b). Dropout from psychological therapies for post-traumatic stress disorder (PTSD) in adults: Systematic review and meta-analysis. *European Journal of Psychotraumatology, 11*(1), 1709709. https://doi.org/10.1080/20008198.2019.1709709
+
+Matura, J.-M., Kessler, H., Holmes, E. A., Timmesfeld, N., Tokic, M. C., Axmacher, N., Blackwell, S. E., Schmidt, A.-C., Schweer, J. M., Hippert, C., Apel, L., Dieris-Hirche, J., Herpertz, S., & Kehyayan, A. (2025). Comparing a new visuospatial intervention administered 3 days after a trauma film to reduce the occurrence of intrusive visual memories: A single-center randomized, controlled trial in healthy participants. *Frontiers in Psychology, 15*, 1454086. https://doi.org/10.3389/fpsyg.2024.1454086
+
+Morina, N., Lancee, J., & Arntz, A. (2017). Imagery rescripting as a clinical intervention for aversive memories: A meta-analysis. *Journal of Behavior Therapy and Experimental Psychiatry, 55*, 6–15. https://doi.org/10.1016/j.jbtep.2016.11.003
 
 Raghuraman, S., Stuttard, N., & Hunt, N. (2021). Evaluating narrative exposure therapy for post-traumatic stress disorder and depression symptoms: A meta-analysis of the evidence base. *Clinical Psychology & Psychotherapy, 28*(1), 1–23. https://doi.org/10.1002/cpp.2486
 
@@ -320,4 +342,6 @@ Thandi, G., Tom, D., Gould, M., McKenna, P., & Greenberg, N. (2015). Impact of a
 van Vliet, N. I., Stant, A. D., Huntjens, R., van Dijk, M. K., & de Jongh, A. (2024). Cost-effectiveness analysis of the treatment of posttraumatic stress disorder related to childhood abuse: Comparison of phase-based treatment and direct trauma-focused treatment. *Frontiers in Psychology, 15*, 1310372. https://doi.org/10.3389/fpsyg.2024.1310372
 
 Youngson, R. (2025). A novel theory of trauma offers new treatment possibilities. *New Zealand Medical Journal, 138*(1623), 95–104. https://doi.org/10.26635/6965.6955
+
+Yue, J., Shi, L., Lin, X., Khan, M. Z., Shi, J., & Lu, L. (2018). Behavioral interventions to eliminate fear responses. *Science China Life Sciences, 61*(6), 625–632. https://doi.org/10.1007/s11427-018-9294-4
 :::
