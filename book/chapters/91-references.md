@@ -85,7 +85,7 @@ Case Management Society of America. (2022). *Standards of practice for case mana
 
 Child Protection Working Group. (2014). *Inter-agency guidelines for case management and child protection*. Global Protection Cluster.
 
-Church, D., et al. (2013). [Trial of EFT with veterans; cited in Lecture 8 — full details to be completed from the original].
+Church, D., Hawk, C., Brooks, A. J., Toukolehto, O., Wren, M., Dinter, I., & Stein, P. (2013). Psychological trauma symptom improvement in veterans using emotional freedom techniques: A randomized controlled trial. *The Journal of Nervous and Mental Disease, 201*(2), 153–160. https://doi.org/10.1097/NMD.0b013e31827f6351
 
 Covey, S. R. (1989). *The 7 habits of highly effective people*. Free Press.
 
@@ -177,7 +177,7 @@ Spitzer, R. L., Kroenke, K., Williams, J. B. W., & Löwe, B. (2006). A brief mea
 
 Stanley, B., & Brown, G. K. (2012). Safety planning intervention: A brief intervention to mitigate suicide risk. *Cognitive and Behavioral Practice, 19*(2), 256–264.
 
-Stapleton, P., et al. (2023). [Meta-analyses of EFT; cited in Lecture 8 — full details to be completed from the original].
+Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., & O'Keefe, T. (2023). Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 14*, 1195286. https://doi.org/10.3389/fpsyg.2023.1195286
 
 Pfund, R. A., Boness, C. L., & Tolin, D. F. (2024). Commentary: Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 15*.
 
