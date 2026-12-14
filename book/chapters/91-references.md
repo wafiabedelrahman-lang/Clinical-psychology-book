@@ -27,6 +27,8 @@
 
 وافي، عبد الرحمن جمعة. (2010). *تقنية الحرية النفسية EFT: المستوى الأول* [شرائح تدريبية]. (شكر المؤلف د. حمود العبري وأ. عماد النهار على مادتهما العلمية).
 
+وافي، عبد الرحمن جمعة، وأبو جحجوح، ضياء. (2015، مايو). فعالية تقنية الحرية النفسية في الحد من اضطراب ما بعد الصدمة النفسية جراء الحرب على غزة. في *كتاب المؤتمر التربوي الخامس: التداعيات التربوية والنفسية للعدوان على غزة* (مج 2، ص 582–611). الجامعة الإسلامية بغزة، كلية التربية، ومؤسسة ميرسي ماليزيا.
+
 برنامج التدريب على الإشراف المهني والكوتشينغ في المهن المساعدة. (2013). *مقدمة في الإشراف المهني* (المساق الأول) [مادة تدريبية]. الأكاديمية الدولية في برلين (INA) وجامعة سيغموند فرويد الخاصة في برلين، بالتعاون مع برنامج غزة للصحة النفسية.
 
 أطباء العالم (MdM)، مصر. (2018). *دليل التدريب على الصحة النفسية* (النسخة العربية).
@@ -47,7 +49,7 @@ A-Tjak, J. G. L., Davis, M. L., Morina, N., Powers, M. B., Smits, J. A. J., & Em
 
 Albaum, C., et al. (2025). Safety planning interventions for suicide prevention in children and adolescents: A systematic review and meta-analysis. *JAMA Pediatrics*.
 
-AlHadethe, A., et al. (2015). [Randomised trial comparing EFT with narrative exposure therapy among Iraqi students; cited in Lecture 8 — full details to be completed from the original].
+AlHadethe, A., Hunt, N., Al-Qaysi, G., & Thomas, S. A. (2015). Randomised controlled study comparing two psychological therapies for posttraumatic stress disorder (PTSD): Emotional freedom techniques (EFT) vs. narrative exposure therapy (NET). *Journal of Traumatic Stress Disorders & Treatment, 4*(4), Article 1000145. https://doi.org/10.4172/2324-8947.1000145
 
 AlHadi, A. N., et al. (2017). An Arabic translation, reliability, and validation of Patient Health Questionnaire in a Saudi sample. *Annals of General Psychiatry, 16*, 32.
 
