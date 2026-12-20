@@ -35,6 +35,8 @@
 
 Humanity & Inclusion (HI). (2024, February). *Standard operating procedures (SOPs) for the integration of MHPSS activities in rehabilitation services for multidisciplinary rehabilitation teams (MDRT): Intervention methodology*. (ملحق كتاب المساق).
 
+Humanity & Inclusion (HI). (2026، مارس). *الصحة النفسية الشاملة والدعم النفسي الاجتماعي الجماعي: ورقة إرشادية* [Inclusive group MHPSS: Tip sheet]. ورقة إرشادية غير منشورة بالعربية.
+
 ## الأدلة الدولية المرفقة
 
 World Health Organization. (2019). *mhGAP community toolkit: Field test version*. Geneva: WHO. ISBN 978-92-4-151655-6. (CC BY-NC-SA 3.0 IGO). عُرض مضمونه بالعربية بصياغة المعدّ، والنص الإنجليزي هو المرجع، ولا يُفهم من ذلك تأييد المنظمة لهذه المادة.

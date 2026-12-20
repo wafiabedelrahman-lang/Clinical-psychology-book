@@ -25,6 +25,9 @@
 | Transference / Counter-transference | الطرح / الطرح المضاد |
 | Competence / Integrity | الكفاءة / الالتزام الخلقي |
 | Confidentiality / Breaking Confidentiality | السرية / كسر السرية |
+| Value Conflict | تضارب القيم بين الأخصائي والمستفيد |
+| Professional Boundaries / Dual Relationship | الحدود المهنية / العلاقة المزدوجة |
+| Mandatory Reporting | التبليغ الإلزامي عن الإساءة والإهمال |
 | Clinical Supervision | الإشراف الإكلينيكي |
 | Insight | الاستبصار |
 | Multidisciplinary Team / Referral | الفريق متعدد التخصصات / الإحالة |
@@ -47,6 +50,7 @@
 | Structured / Semi-structured / Unstructured Interview | المقابلة المقننة / شبه المقننة / الحرة |
 | Anamnesis / Catamnesis | السيرة الماضية / السيرة التتبعية |
 | Rapport | الألفة |
+| Cultural Competence / Stereotyping | الكفاءة الثقافية / النمطية |
 | Empathy / Unconditional Positive Regard / Genuineness | التعاطف / التقدير الإيجابي غير المشروط / الأصالة |
 | Facilitation / Transition / Action | التيسير / الانتقالية / الفعل (نموذج جازدا) |
 | Respect / Warmth | الاحترام / الدفء |
@@ -86,6 +90,8 @@
 | SMART Goals | الأهداف الذكية |
 | Reliable Change / Clinical Significance | التغير الموثوق / الدلالة الإكلينيكية |
 | Burnout / Self-care | الاحتراق / الرعاية الذاتية |
+| Unaccompanied / Separated Child | الطفل غير المصحوب / الطفل المنفصل |
+| Best Interests of the Child | المصلحة الفضلى للطفل |
 
 ## الفصل الخامس: التشخيص والتقييم
 
@@ -137,6 +143,7 @@
 | Emotional Freedom Techniques (EFT) | تقنية الحرية النفسية |
 | Subjective Units of Distress (SUDS) | وحدات الانزعاج الذاتي (التقدير من 0 إلى 10) |
 | Stabilization / Grounding | التثبيت / التأريض |
+| Behavioral Activation / Graded Task Assignment | التنشيط السلوكي / تدرّج المهام |
 | Complex PTSD | اضطراب ما بعد الصدمة المركّب |
 | Psychological Debriefing | التفريغ النفسي |
 | Phase-based Treatment | العلاج بالمراحل |
