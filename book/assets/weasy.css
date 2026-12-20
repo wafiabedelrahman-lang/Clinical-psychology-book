@@ -1,0 +1,14 @@
+figure img.diagram { display: inline-block; width: 100%; height: auto; margin: 0; }
+figure img.photo { display: inline-block; max-width: 70%; max-height: 17cm; margin: 0; }
+svg:not([width]) { width: 100%; }
+.cover .inner { top: 30mm; right: 22mm; bottom: 24mm; left: 22mm; }
+.cover .band { top: auto; left: 0; right: 0; bottom: 0; }
+.cover .art img { width: 100%; }
+.cover { background: #1a4f66 !important; }
+.cover .inner { position: static !important; display: block !important; padding: 30mm 22mm 0 22mm; }
+.cover .author { margin-top: 10mm; }
+.cover .band { height: 40mm; }
+.cover { height: 297mm !important; }
+.cover .band { display: none !important; }
+table.lecture-index td.ch { white-space: nowrap; }
+table.lecture-index a { color: inherit; text-decoration: none; }
