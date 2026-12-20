@@ -64,6 +64,12 @@
 | المصطلح | المعنى |
 |---|---|
 | Case Management / Case Manager | إدارة الحالة / مدير الحالة |
+| Direct / Indirect Services | الخدمات المباشرة / الخدمات غير المباشرة |
+| Intensive / Resource Coordination / Administrative Case Management | إدارة الحالة المكثفة / تنسيق الموارد / الإدارية |
+| Person-in-Environment (PIE) | الشخص في بيئته |
+| Strengths-Based Approach / Reframing | المنهج القائم على نقاط القوة / إعادة التأطير |
+| Motivational Interviewing (MI) | المقابلة التحفيزية |
+| Care Plan Meeting / Interagency Referral Form | اجتماع خطة الرعاية / نموذج الإحالة بين الجهات |
 | Case Study / Case History | دراسة الحالة / تاريخ الحالة |
 | Biopsychosocial Assessment | التقييم البيولوجي النفسي الاجتماعي |
 | Psychosocial Assessment / Baseline | الفحص النفسي الاجتماعي / الخط القاعدي |

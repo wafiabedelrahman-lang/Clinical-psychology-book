@@ -40,6 +40,8 @@ Humanity & Inclusion (HI). (2024, February). *Standard operating procedures (SOP
 World Health Organization. (2019). *mhGAP community toolkit: Field test version*. Geneva: WHO. ISBN 978-92-4-151655-6. (CC BY-NC-SA 3.0 IGO). عُرض مضمونه بالعربية بصياغة المعدّ، والنص الإنجليزي هو المرجع، ولا يُفهم من ذلك تأييد المنظمة لهذه المادة.
 
 de Jong, K. (2011). *Psychosocial and mental health interventions in areas of mass violence: A community-based approach* (2nd ed.). Amsterdam: Médecins Sans Frontières – Operational Centre Amsterdam.
+
+International Medical Corps (IMC). (2016، يناير). *تدريب إدارة الحالة* [Case management training: mental health and protection case management]. الوحدات 1–10، شرائح تدريبية بالعربية، مادة تدريبية غير منشورة. تُحال إليها أطر الإثراء برقم الوحدة (Module).
 :::
 
 ::: {.refs .ltr dir="ltr"}
