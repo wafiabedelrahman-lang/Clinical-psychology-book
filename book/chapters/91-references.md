@@ -181,7 +181,7 @@ Stanley, B., & Brown, G. K. (2012). Safety planning intervention: A brief interv
 
 Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., & O'Keefe, T. (2023). Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 14*, 1195286. https://doi.org/10.3389/fpsyg.2023.1195286
 
-Pfund, R. A., Boness, C. L., & Tolin, D. F. (2024). Commentary: Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 15*.
+Pfund, R. A., Boness, C. L., & Tolin, D. F. (2024). Commentary: Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 15*, Article 1308687. https://doi.org/10.3389/fpsyg.2024.1308687
 
 Storr, A. (1979). *The art of psychotherapy*. Secker & Warburg / Heinemann.
 
