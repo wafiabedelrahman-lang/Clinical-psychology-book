@@ -12,3 +12,10 @@ svg:not([width]) { width: 100%; }
 .cover .band { display: none !important; }
 table.lecture-index td.ch { white-space: nowrap; }
 table.lecture-index a { color: inherit; text-decoration: none; }
+
+/* Contents page: WeasyPrint misplaces the dotted flex filler, so drop it; fit the list on one page */
+.toc a { justify-content: space-between; }
+.toc a .dots { display: none; }
+.toc .toc-ch > a { margin-top: .8mm; padding-top: .4mm; font-size: 10.4pt; line-height: 1.5; }
+.toc .toc-back > a { margin-top: .3mm; font-size: 10.4pt; line-height: 1.5; }
+.toc .toc-lec > a { line-height: 1.45; }

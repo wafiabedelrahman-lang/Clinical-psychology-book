@@ -62,7 +62,7 @@ class Fig:
         self.add(f'<path d="{d}" stroke="{color}" stroke-width="{sw}" fill="{fill}"{m}/>')
 
     # --- composite helpers --------------------------------------------------
-    def card(self, x, y, w, h, title, body=None, color="blue", tsize=16, bsize=13):
+    def card(self, x, y, w, h, title, body=None, color="blue", tsize=16, bsize=13, tlsize=None):
         """A box with a solid header strip and optional body text."""
         dark, light = C[color]
         self.rect(x, y, w, h, color)
@@ -71,7 +71,7 @@ class Fig:
             return
         hh = tsize * 2.3
         self.add(f'<path d="M{x},{y + hh} v{-(hh - 10)} a10,10 0 0 1 10,-10 h{w - 20} a10,10 0 0 1 10,10 v{hh - 10} z" fill="{dark}"/>')
-        self.text(x + w / 2, y + hh / 2 + 1, title, size=tsize, color="#ffffff", weight=700)
+        self.text(x + w / 2, y + hh / 2 + 1, title, size=tlsize or tsize, color="#ffffff", weight=700)
         self.text(x + w / 2, y + hh + (h - hh) / 2, body, size=bsize, color=INK)
 
     def pill(self, x, y, w, h, s, color="blue", size=14, solid=True):

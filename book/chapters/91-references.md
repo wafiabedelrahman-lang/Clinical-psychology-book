@@ -9,6 +9,8 @@
 
 عسكر، رأفت السيد أحمد. (2009). *علم النفس الإكلينيكي: التشخيص والتنبؤ في ميدان الاضطرابات النفسية والعقلية*. المؤلف.
 
+إبراهيم، عبد الستار، وعسكر، عبد الله. (2008). *علم النفس الإكلينيكي في ميدان الطب النفسي* (ط 4). القاهرة: المؤلفان (يُطلب من مكتبة الأنجلو المصرية). (الفصل الأول: علم النفس الإكلينيكي وأخصائيوه، ص 13–48)
+
 رضوان، سامر جميل. (د.ت.). الفصل الخامس: إدارة الجلسة التشخيصية. في *علم النفس الإكلينيكي (مقرر المساق المجمّع)*.
 
 نيستول، مايكل س. (2015). *المدخل إلى الإرشاد النفسي من منظور فني وعلمي* (ترجمة مراد علي سعد وأحمد عبدالله الشريفين). عمّان: دار الفكر. (نُشر الأصل الإنجليزي، الطبعة الرابعة، عن Pearson: Nystul, M. S. *Introduction to counseling: An art and science perspective*). وما نُقل فيه عن Kitchener وShaw & Shaw (2006) نُقل بواسطته.
@@ -32,6 +34,8 @@
 العطاس، هاشم. (2026، 5 ديسمبر). *تقنيات باستخدام الذكريات لمعالجة الصدمات النفسية* (المحاضرة الثالثة، الدورة التاسعة) [محاضرة مرئية]. https://www.youtube.com/watch?v=M9PFNNjx9bA
 
 وافي، عبد الرحمن جمعة. (2026). *محاضرات مساق علم النفس الإكلينيكي* [محاضرات مسجلة وأدلة مصورة]. قسم علم النفس، جامعة الأقصى.
+
+وافي، عبد الرحمن جمعة. (د.ت.). *مبادئ الإرشاد النفسي: المحاضرة الأولى* [محاضرة مرئية]. https://www.youtube.com/watch?v=TQJvSlA5KAA
 
 وافي، عبد الرحمن جمعة. (2010). *تقنية الحرية النفسية EFT: المستوى الأول* [شرائح تدريبية]. (شكر المؤلف د. حمود العبري وأ. عماد النهار على مادتهما العلمية).
 
@@ -150,6 +154,8 @@ Macneil, C. A., Hasty, M. K., Conus, P., & Berk, M. (2012). Is diagnosis enough 
 Kuyken, W., et al. (2016). Efficacy of mindfulness-based cognitive therapy in prevention of depressive relapse: An individual patient data meta-analysis from randomized trials. *JAMA Psychiatry*.
 
 Mahl, G. F. (1956). Disturbances and silences in the patient's speech in psychotherapy. *Journal of Abnormal and Social Psychology, 53*(1), 1–15.
+
+Maier, S. F., & Seligman, M. E. P. (2016). Learned helplessness at fifty: Insights from neuroscience. *Psychological Review, 123*(4), 349–367. https://doi.org/10.1037/rev0000033
 
 Manley, M. R. S. (2000). Psychiatric interview, history, and mental status examination. In B. J. Sadock & V. A. Sadock (Eds.), *Kaplan & Sadock's comprehensive textbook of psychiatry* (7th ed.). Lippincott Williams & Wilkins.
 

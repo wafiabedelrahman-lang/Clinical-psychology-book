@@ -106,7 +106,7 @@ steps = [("بكالوريوس", "إرشاد نفسي، طب،\nتمريض، صي
 w = 150
 x = 860 - 16 - w
 for i, (t, b, c) in enumerate(steps):
-    f.card(x, 40, w, 130, t, b, color=c, tsize=13.5, bsize=11.5)
+    f.card(x, 40, w, 130, t, b, color=c, tsize=11.5 if len(t) > 16 else 13.5, bsize=11.5)
     if i < 4:
         f.line(x - 2, 105, x - 18, 105, color=MUTED, arrow=True)
     x -= w + 20

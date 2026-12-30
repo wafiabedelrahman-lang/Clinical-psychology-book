@@ -3,10 +3,10 @@
 
 Usage (from the repository root):
     python3 book/build_weasy.py            # build the PDF named in build.OUT_PDF
-    python3 book/build_weasy.py --png      # first re-render figures/png from the SVGs (needs LibreOffice)
+    python3 book/build_weasy.py --png      # first re-render figures/png from the SVGs (needs Playwright)
 
 Why: WeasyPrint shapes Arabic body text well, but draws Arabic text inside inline SVG in
-reverse order. So every SVG figure (and the cover art) is used as a PNG rendered by LibreOffice,
+reverse order. So every SVG figure (and the cover art) is used as a PNG rendered by Chromium,
 kept in figures/png. Extra print rules for WeasyPrint are in assets/weasy.css.
 Needs: pandoc, pdfinfo/pdftotext, `pip install weasyprint`.
 """
@@ -21,6 +21,9 @@ spec.loader.exec_module(m)
 
 
 def render_pngs():
+    # build.main() regenerates the SVGs from figures/ch*.py, so do the same first
+    for script in sorted((BOOK / "figures").glob("ch*.py")) + [BOOK / "figures" / "cover.py"]:
+        subprocess.run([sys.executable, script.name], cwd=BOOK / "figures", check=True)
     tmp = PNG / "tmp"
     tmp.mkdir(parents=True, exist_ok=True)
     for f in sorted((BOOK / "figures").glob("*.svg")):
@@ -28,13 +31,8 @@ def render_pngs():
         if f.name == "cover-art.svg":  # give the cover art the cover's solid colour
             s = re.sub(r"(<svg[^>]*>)", r'\1<rect x="0" y="0" width="640" height="330" fill="#1a4f66"/>', s, count=1)
         (tmp / f.name).write_text(s, encoding="utf-8")
-        vb = re.search(r'viewBox="[\d.\-]+ [\d.\-]+ ([\d.]+) ([\d.]+)"', s)
-        w, h = (float(vb.group(1)), float(vb.group(2))) if vb else (1000, 600)
-        W = 2400
-        flt = "png:draw_png_Export:" + json.dumps({"PixelWidth": {"type": "long", "value": str(W)},
-                                                   "PixelHeight": {"type": "long", "value": str(int(W * h / w))}})
-        subprocess.run(["soffice", "--headless", "--convert-to", flt, "--outdir", str(PNG), str(tmp / f.name)],
-                       capture_output=True, timeout=180)
+    subprocess.run(["node", str(BOOK / "render_figs.js"), str(tmp), str(PNG), str(BOOK / "assets" / "fonts")],
+                   check=True, timeout=300)
     shutil.rmtree(tmp)
 
 

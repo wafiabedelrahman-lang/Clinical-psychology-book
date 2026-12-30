@@ -20,7 +20,7 @@ for i, (t, b, c) in enumerate(items):
 f.save("fig-1-1-five-words.svg")
 
 # 1-2 criteria ----------------------------------------------------------------
-f = Fig(860, 300)
+f = Fig(860, 322)
 f.circle(430, 160, 70, "blue", solid=True)
 f.text(430, 160, "هل يحتاج السلوك\nإلى مساعدة؟", size=15, color="#fff", weight=700)
 crit = [
@@ -32,7 +32,7 @@ crit = [
 for cx, cy, t, b, c in crit:
     f.card(cx - 105, cy - 55, 210, 110, t, b, color=c, tsize=15, bsize=12.5)
     f.line(430 + (cx - 430) * 0.33, 160 + (cy - 160) * 0.55, cx - 105 if cx > 430 else cx + 105, cy, color=C[c][0], sw=1.5)
-f.text(430, 285, "لا نحكم بمعيار واحد، ولا من موقف واحد، ولا بمعزل عن الظروف", size=13, color=MUTED)
+f.text(430, 308, "لا نحكم بمعيار واحد، ولا من موقف واحد، ولا بمعزل عن الظروف", size=13, color=MUTED)
 f.save("fig-1-2-criteria.svg")
 
 # 1-3 scientist practitioner cycle -------------------------------------------
@@ -67,14 +67,14 @@ events = [
 f = Fig(860, 430)
 f.line(30, 215, 830, 215, color=C["blue"][0], sw=3)
 n = len(events)
-step = 760 / (n - 1)
+step = 724 / (n - 1)
 for k, (year, desc, c) in enumerate(events):
-    x = 800 - k * step
+    x = 792 - k * step
     up = k % 2 == 0
     cy = 105 if up else 325
     f.line(x, 215, x, cy + (48 if up else -48), color=C[c][0], sw=1.5)
     f.circle(x, 215, 7, c, solid=True)
-    bw = 128
+    bw = 124
     bx = min(max(x - bw / 2, 4), 860 - bw - 4)
     f.rect(bx, cy - 48, bw, 96, c)
     f.text(bx + bw / 2, cy - 28, year, size=13.5, weight=700, color=C[c][0])
