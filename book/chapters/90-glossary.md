@@ -29,6 +29,8 @@
 | Professional Boundaries / Dual Relationship | الحدود المهنية / العلاقة المزدوجة |
 | Ethical Decision Making | اتخاذ القرار الأخلاقي |
 | Formal / Informal Helping | المساعدة الرسمية / غير الرسمية |
+| Referral Question / Referral Source | سؤال الإحالة / مصدر الإحالة |
+| Collateral Interview | المقابلة الرادفة |
 | Online Counseling | الإرشاد عبر الإنترنت (عن بُعد) |
 | Mandatory Reporting | التبليغ الإلزامي عن الإساءة والإهمال |
 | Clinical Supervision | الإشراف الإكلينيكي |
