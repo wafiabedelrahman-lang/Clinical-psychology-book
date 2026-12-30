@@ -68,6 +68,24 @@ def cover_html():
                   f'<div class="art"><img src="{uri(PNG / "cover-art.png")}"></div>', _cover(), count=1, flags=re.S)
 
 
+def split_naskh(css):
+    """Give the Latin subset of Noto Naskh its own family name.
+
+    style.css declares the Arabic and Latin files as one family. WeasyPrint can then draw Latin
+    letters, digits and punctuation with the Arabic file's glyphs, which prints as nonsense.
+    """
+    fam = '"Noto Naskh Arabic"'
+    out = []
+    for line in css.split("\n"):
+        if "@font-face" in line:
+            if re.search(r"noto-naskh-arabic-latin|U\+0000-00FF", line):
+                line = line.replace(fam, '"Noto Naskh Latin"')
+        elif fam in line and '"Noto Naskh Latin"' not in line:
+            line = line.replace(fam, '"Noto Naskh Latin", ' + fam)
+        out.append(line)
+    return "\n".join(out)
+
+
 _sh = m.sh
 
 
@@ -75,7 +93,13 @@ def sh(cmd, **kw):
     if cmd[0] == "node":  # render.js -> WeasyPrint
         from weasyprint import HTML, CSS
         t = time.time()
-        HTML(filename=str(cmd[2])).write_pdf(str(cmd[3]), stylesheets=[CSS(filename=str(BOOK / "assets" / "weasy.css"))])
+        src = Path(cmd[2])
+        html = src.read_text(encoding="utf-8")
+        link = '<link rel="stylesheet" href="../assets/style.css">'
+        assert html.count(link) == 1, "style.css link not found in book.html"
+        css = split_naskh((BOOK / "assets" / "style.css").read_text(encoding="utf-8"))
+        html = html.replace(link, "<style>" + css.replace('url("fonts/', 'url("../assets/fonts/') + "</style>")
+        HTML(string=html, base_url=str(src)).write_pdf(str(cmd[3]), stylesheets=[CSS(filename=str(BOOK / "assets" / "weasy.css"))])
         print("rendered in", round(time.time() - t), "s", flush=True)
         return ""
     return _sh(cmd, **kw)

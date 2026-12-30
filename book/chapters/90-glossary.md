@@ -27,6 +27,9 @@
 | Confidentiality / Breaking Confidentiality | السرية / كسر السرية |
 | Value Conflict | تضارب القيم بين الأخصائي والمستفيد |
 | Professional Boundaries / Dual Relationship | الحدود المهنية / العلاقة المزدوجة |
+| Ethical Decision Making | اتخاذ القرار الأخلاقي |
+| Formal / Informal Helping | المساعدة الرسمية / غير الرسمية |
+| Online Counseling | الإرشاد عبر الإنترنت (عن بُعد) |
 | Mandatory Reporting | التبليغ الإلزامي عن الإساءة والإهمال |
 | Clinical Supervision | الإشراف الإكلينيكي |
 | Insight | الاستبصار |
