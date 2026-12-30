@@ -28,6 +28,7 @@
 | Value Conflict | تضارب القيم بين الأخصائي والمستفيد |
 | Professional Boundaries / Dual Relationship | الحدود المهنية / العلاقة المزدوجة |
 | Ethical Decision Making | اتخاذ القرار الأخلاقي |
+| Splitting | الانقسام: تمزيق الفريق بين أعضائه |
 | Formal / Informal Helping | المساعدة الرسمية / غير الرسمية |
 | Referral Question / Referral Source | سؤال الإحالة / مصدر الإحالة |
 | Collateral Interview | المقابلة الرادفة |
@@ -57,6 +58,8 @@
 | Rapport | الألفة |
 | Cultural Competence / Stereotyping | الكفاءة الثقافية / النمطية |
 | Empathy / Unconditional Positive Regard / Genuineness | التعاطف / التقدير الإيجابي غير المشروط / الأصالة |
+| Active Listening | الإنصات النشط |
+| Critical Listening | الإنصات الانتقادي |
 | Facilitation / Transition / Action | التيسير / الانتقالية / الفعل (نموذج جازدا) |
 | Respect / Warmth | الاحترام / الدفء |
 | Concreteness / Self-disclosure | العيانية / الإفصاح عن الذات |
@@ -111,6 +114,9 @@
 | Reliability / Validity / Construct Validity | الثبات / الصدق / الصدق البنائي |
 | Standardization / Norms | التقنين / المعايير |
 | Case Formulation / Case Conceptualization | الصياغة الإكلينيكية / تصور الحالة |
+| Antecedents–Behavior–Consequences (ABC) | السوابق والسلوك والنتائج |
+| BASIC ID | قنوات لازاروس السبع لتصوير المشكلة |
+| Baseline | خط الأساس |
 | Presenting / Predisposing / Precipitating / Perpetuating / Protective | المشكلة الحالية / المهيِّئة / المفجِّرة / المديمة / الحامية (5Ps) |
 | Screening Tool | أداة الفرز |
 | Cut-off / Sensitivity / Specificity | نقطة القطع / الحساسية / النوعية |
