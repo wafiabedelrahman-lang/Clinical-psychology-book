@@ -307,6 +307,8 @@ Zakhour, M., et al. (2021). Suicidal ideation among Lebanese adults: Scale valid
 
 Astill Wright, L., Barawi, K., Kitchiner, N., Kitney, D., Lewis, C., Roberts, A., Roberts, N. P., Simon, N., Ariti, C., Nussey, I., Muss, D., & Bisson, J. I. (2023). Rewind for posttraumatic stress disorder: A randomised controlled trial. *Depression and Anxiety, 2023*, 6279649. https://doi.org/10.1155/2023/6279649
 
+Awaad, R., & Ali, S. (2015). Obsessional disorders in al-Balkhi's 9th century treatise: Sustenance of the Body and Soul. *Journal of Affective Disorders, 180*, 185–189. https://doi.org/10.1016/j.jad.2015.03.003
+
 Boness, C. L., Pfund, R., & Tolin, D. F. (2024). Acupressure in psychotherapy as an unsinkable rubber duck: A reply to Feinstein (2023). *Journal of Psychotherapy Integration, 34*(2), 190–199. https://doi.org/10.1037/int0000315
 
 Chen, W.-T., Chao, T.-Y., Huang, W.-Z., Hsu, C.-W., Tseng, P.-T., Tzeng, N.-S., Chang, H.-A., Yeh, C.-B., Weng, J.-P., Hsieh, P.-H., & Chen, T.-Y. (2025). Effectiveness of emotional freedom techniques in alleviating symptoms associated with posttraumatic stress disorder: A systematic review and meta-analysis. *European Archives of Psychiatry and Clinical Neuroscience, 275*(7), 2027–2037. https://doi.org/10.1007/s00406-025-02000-4
@@ -327,11 +329,19 @@ Elshamy, F., Hamadeh, A., Billings, J., & Alyafei, A. (2023). Mental illness and
 
 Galatzer-Levy, I. R., Huang, S. H., & Bonanno, G. A. (2018). Trajectories of resilience and dysfunction following potential trauma: A review and statistical evaluation. *Clinical Psychology Review, 63*, 41–55. https://doi.org/10.1016/j.cpr.2018.05.008
 
+Eubanks, C. F., Muran, J. C., & Safran, J. D. (2018). Alliance rupture repair: A meta-analysis. *Psychotherapy, 55*(4), 508–519. https://doi.org/10.1037/pst0000185
+
 Hayes, J. A., Gelso, C. J., Goldberg, S., & Kivlighan, D. M. (2018). Countertransference management and effective psychotherapy: Meta-analytic findings. *Psychotherapy, 55*(4), 496–507. https://doi.org/10.1037/pst0000189
+
+Hughes, A. M., Gregory, M. E., Joseph, D. L., Sonesh, S. C., Marlow, S. L., Lacerenza, C. N., Benishek, L. E., King, H. B., & Salas, E. (2016). Saving lives: A meta-analysis of team training in healthcare. *Journal of Applied Psychology, 101*(9), 1266–1304. https://doi.org/10.1037/apl0000120
 
 Iyadurai, L., Blackwell, S. E., Meiser-Stedman, R., Watson, P. C., Bonsall, M. B., Geddes, J. R., Nobre, A. C., & Holmes, E. A. (2018). Preventing intrusive memories after trauma via a brief intervention involving Tetris computer game play in the emergency department: A proof-of-concept randomized controlled trial. *Molecular Psychiatry, 23*(3), 674–682. https://doi.org/10.1038/mp.2017.23
 
-Kip, A., Schoppe, L., Arntz, A., & Morina, N. (2023). Efficacy of imagery rescripting in treating mental disorders associated with aversive memories: An updated meta-analysis. *Journal of Anxiety Disorders, 99*, 102772. https://doi.org/10.1016/j.janxdis.2023.102772
+Kip, A., Schoppe, L., Arntz, A., & Mitha, K. (2020). Conceptualising and addressing mental disorders amongst Muslim communities: Approaches from the Islamic Golden Age. *Transcultural Psychiatry, 57*(6), 763–774. https://doi.org/10.1177/1363461520962603
+
+Morina, N. (2023). Efficacy of imagery rescripting in treating mental disorders associated with aversive memories: An updated meta-analysis. *Journal of Anxiety Disorders, 99*, 102772. https://doi.org/10.1016/j.janxdis.2023.102772
+
+Koetschet, P. (2016). Experiencing madness: Mental patients in medieval Arabo-Islamic medicine. *Studies in Ancient Medicine, 45*, 224–244.
 
 Kroener, J., Hack, L., Mayer, B., & Sosic-Vasic, Z. (2023). Imagery rescripting as a short intervention for symptoms associated with mental images in clinical disorders: A systematic review and meta-analysis. *Journal of Psychiatric Research, 166*, 49–60. https://doi.org/10.1016/j.jpsychires.2023.09.010
 
@@ -356,6 +366,8 @@ Sebastian, B., & Nelms, J. (2017). The effectiveness of emotional freedom techni
 Simon, G. E., Rutter, C. M., Peterson, D., Oliver, M., Whiteside, U., Operskalski, B., & Ludman, E. J. (2013). Does response on the PHQ-9 Depression Questionnaire predict subsequent suicide attempt or suicide death? *Psychiatric Services, 64*(12), 1195–1202. https://doi.org/10.1176/appi.ps.201200587
 
 Stapleton, P., Kip, K., Church, D., Toussaint, L., Footman, J., Ballantyne, P., & O'Keefe, T. (2023). Emotional freedom techniques for treating post traumatic stress disorder: An updated systematic review and meta-analysis. *Frontiers in Psychology, 14*, 1195286. https://doi.org/10.3389/fpsyg.2023.1195286
+
+Starmer, A. J., Spector, N. D., Srivastava, R., West, D. C., Rosenbluth, G., Allen, A. D., … Landrigan, C. P. (2014). Changes in medical errors after implementation of a handoff program. *New England Journal of Medicine, 371*(19), 1803–1812. https://doi.org/10.1056/NEJMsa1405556
 
 Sturt, J., Ali, S., Robertson, W., Metcalfe, D., Grove, A., Bourne, C., & Bridle, C. (2012). Neurolinguistic programming: A systematic review of the effects on health outcomes. *British Journal of General Practice, 62*(604), e757–e764. https://doi.org/10.3399/bjgp12X658287
 

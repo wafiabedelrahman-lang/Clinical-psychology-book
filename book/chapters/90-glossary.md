@@ -25,6 +25,8 @@
 | Primary / Secondary / Tertiary Prevention | الوقاية الأولية / الثانوية / الثالثية |
 | Advocacy | المناصرة |
 | Look, Listen, Link | شاهد، استمع، اربط |
+| Handoff (I-PASS) | تسليم الحالة |
+| Consultation / Mediation | الاستشارة / الوساطة |
 | Transference / Counter-transference | الطرح / الطرح المضاد |
 | Competence / Integrity | الكفاءة / الالتزام الخلقي |
 | Confidentiality / Breaking Confidentiality | السرية / كسر السرية |
@@ -62,6 +64,7 @@
 | Cultural Competence / Stereotyping | الكفاءة الثقافية / النمطية |
 | Paraphrasing / Reflection of Feeling / Summarizing | إعادة الصياغة / عكس المشاعر / التلخيص |
 | Stages of Change | مراحل التغيير |
+| Alliance Rupture / Repair | تصدع التحالف العلاجي / إصلاحه |
 | Empathy / Unconditional Positive Regard / Genuineness | التعاطف / التقدير الإيجابي غير المشروط / الأصالة |
 | Active Listening | الإنصات النشط |
 | Critical Listening | الإنصات الانتقادي |
@@ -103,6 +106,7 @@
 | Relapse Prevention | منع الانتكاس |
 | SMART Goals | الأهداف الذكية |
 | Reliable Change / Clinical Significance | التغير الموثوق / الدلالة الإكلينيكية |
+| Positive Predictive Value (PPV) | القيمة التنبؤية الموجبة |
 | Burnout / Self-care | الاحتراق / الرعاية الذاتية |
 | Unaccompanied / Separated Child | الطفل غير المصحوب / الطفل المنفصل |
 | Best Interests of the Child | المصلحة الفضلى للطفل |
