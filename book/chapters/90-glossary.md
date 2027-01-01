@@ -21,6 +21,9 @@
 | Token Economy | الاقتصاد الرمزي |
 | Continuous Quality Improvement | التحسين المستمر للجودة |
 | Psychological First Aid (PFA) | الإسعاف النفسي الأولي |
+| Crisis Intervention | التدخل في الأزمة |
+| Primary / Secondary / Tertiary Prevention | الوقاية الأولية / الثانوية / الثالثية |
+| Advocacy | المناصرة |
 | Look, Listen, Link | شاهد، استمع، اربط |
 | Transference / Counter-transference | الطرح / الطرح المضاد |
 | Competence / Integrity | الكفاءة / الالتزام الخلقي |
@@ -57,6 +60,8 @@
 | Anamnesis / Catamnesis | السيرة الماضية / السيرة التتبعية |
 | Rapport | الألفة |
 | Cultural Competence / Stereotyping | الكفاءة الثقافية / النمطية |
+| Paraphrasing / Reflection of Feeling / Summarizing | إعادة الصياغة / عكس المشاعر / التلخيص |
+| Stages of Change | مراحل التغيير |
 | Empathy / Unconditional Positive Regard / Genuineness | التعاطف / التقدير الإيجابي غير المشروط / الأصالة |
 | Active Listening | الإنصات النشط |
 | Critical Listening | الإنصات الانتقادي |
@@ -87,6 +92,7 @@
 | Psychosocial Assessment / Baseline | الفحص النفسي الاجتماعي / الخط القاعدي |
 | Informed Consent / Assent | الموافقة المستنيرة / القبول (لدى الطفل) |
 | Intake / Care Plan / Follow-up / Discharge | الاستقبال / خطة الرعاية / المتابعة / الإغلاق |
+| Lapse / Relapse | الزلة / الانتكاسة |
 | Genogram | شجرة العائلة |
 | Mental Status Examination (MSE) | فحص الحالة العقلية |
 | Affect / Mood | الوجدان / المزاج |
